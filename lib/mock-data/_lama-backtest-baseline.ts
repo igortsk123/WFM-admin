@@ -8,8 +8,8 @@
  * (shop_code / work_type / zone / status) → ~6x compression vs flat array.
  * Use {@link LAMA_BACKTEST_BASELINE} to materialize records as objects.
  *
- * Built at: 2026-12-10T22:05:43Z
- * Date range: 2026-11-11 to 2026-12-11 (30 day(s))
+ * Built at: 2026-12-11T22:05:40Z
+ * Date range: 2026-11-12 to 2026-12-12 (30 day(s))
  *
  * 0 records, 0 shops, 0 work_types,
  * 0 zones, 0 statuses.
@@ -55,8 +55,6 @@ export const BACKTEST_STATUSES: readonly string[] = [];
 
 /** date → tuples (compact storage; используйте {@link LAMA_BACKTEST_BASELINE}). */
 export const BACKTEST_BY_DATE: Readonly<Record<string, readonly BacktestTuple[]>> = {
-  "2026-11-11": [
-  ],
   "2026-11-12": [
   ],
   "2026-11-13": [
@@ -115,6 +113,8 @@ export const BACKTEST_BY_DATE: Readonly<Record<string, readonly BacktestTuple[]>
   ],
   "2026-12-11": [
   ],
+  "2026-12-12": [
+  ],
 };
 
 function _materializeBacktestBaseline(): BacktestTaskRecord[] {
@@ -143,6 +143,6 @@ function _materializeBacktestBaseline(): BacktestTaskRecord[] {
 /** Полностью развёрнутый массив записей (декодирован из {@link BACKTEST_BY_DATE}). */
 export const LAMA_BACKTEST_BASELINE: readonly BacktestTaskRecord[] = _materializeBacktestBaseline();
 
-export const BACKTEST_BUILT_AT = "2026-12-10T22:05:43Z";
-export const BACKTEST_DATE_RANGE: { from: string; to: string; days: number } = { from: "2026-11-11", to: "2026-12-11", days: 30 };
+export const BACKTEST_BUILT_AT = "2026-12-11T22:05:40Z";
+export const BACKTEST_DATE_RANGE: { from: string; to: string; days: number } = { from: "2026-11-12", to: "2026-12-12", days: 30 };
 export const BACKTEST_TOTAL_RECORDS = 0;
